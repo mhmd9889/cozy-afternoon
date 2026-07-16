@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>دعوة خاصة لخالتي الغالية ☕✨</title>
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@500;700;800&family=Reem+Kufi:wght@500;700&display=swap" rel="stylesheet">
+  <style>
+    * {
+      box-sizing: border-box;
+      user-select: none;
+      -webkit-user-select: none;
+    }
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: #f7ebe1; /* لون دافئ يشبه رغوة النسكافيه */
+      font-family: 'Tajawal', sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      overflow: hidden;
+    }
+    .main-container {
+      background: #ffffff;
+      border: 3px solid #d4a373;
+      border-radius: 30px;
+      padding: 40px 20px;
+      width: 90%;
+      max-width: 400px;
+      text-align: center;
+      box-shadow: 0 10px 30px rgba(212, 163, 115, 0.2);
+      position: relative;
+      transition: all 0.5s ease;
+    }
+    .title {
+      color: #6f4e37; /* لون القهوة الداكن */
+      font-size: 24px;
+      font-weight: 800;
+      margin-bottom: 30px;
+    }
+    /* تصميم فنجان النسكافيه بالـ CSS */
+    .cup-wrapper {
+      position: relative;
+      width: 150px;
+      height: 150px;
+      margin: 0 auto 30px auto;
+      cursor: pointer;
+    }
+    .steam-container {
+      position: absolute;
+      top: -20px;
+      left: 45px;
+      display: flex;
+      gap: 8px;
+    }
+    .steam {
+      width: 4px;
+      height: 20px;
+      background-color: #d4a373;
+      border-radius: 2px;
+      animation: rise 1.8s infinite ease-in-out;
+      opacity: 0;
+    }
+    .steam:nth-child(2) { animation-delay: 0.6s; }
+    .steam:nth-child(3) { animation-delay: 1.2s; }
+    @keyframes rise {
+      0% { transform: translateY(0) scaleY(0.5); opacity: 0; }
+      50% { opacity: 0.6; }
+      100% { transform: translateY(-25px) scaleY(1.5); opacity: 0; }
+    }
+    .nescafe-cup {
+      font-size: 85px;
+      line-height: 120px;
+      animation: float 2.5s infinite ease-in-out;
+    }
+    @keyframes float {
+      0%, 100% { transform: translateY(0) rotate(0deg); }
+      50% { transform: translateY(-8px) rotate(3deg); }
+    }
+    /* زر التفاعل */
+    .action-btn {
+      background-color: #6f4e37;
+      color: white;
+      border: none;
+      padding: 12px 35px;
+      font-size: 18px;
+      font-weight: 700;
+      border-radius: 30px;
+      cursor: pointer;
+      font-family: 'Tajawal', sans-serif;
+      box-shadow: 0 5px 15px rgba(111, 78, 55, 0.3);
+      transition: transform 0.2s, background-color 0.2s;
+    }
+    .action-btn:hover {
+      background-color: #8c6246;
+      transform: scale(1.05);
+    }
+    /* شاشة بطاقة العصرية */
+    #invitationCard {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: #ffffff;
+      border-radius: 27px;
+      padding: 35px 25px;
+      display: none;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      z-index: 5;
+      animation: slideUp 0.6s cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards;
+    }
+    @keyframes slideUp {
+      0% { opacity: 0; transform: translateY(50px); }
+      100% { opacity: 1; transform: translateY(0); }
+    }
+    .invitation-title {
+      font-family: 'Reem Kufi', sans-serif;
+      font-size: 32px;
+      color: #e76f51;
+      margin: 0 0 15px 0;
+      font-weight: 700;
+      text-shadow: 1px 1px 2px rgba(0,0,0,0.05);
+    }
+    .invitation-desc {
+      color: #5c4033;
+      font-size: 17px;
+      line-height: 1.8;
+      margin-bottom: 25px;
+    }
+    .heart-icon {
+      font-size: 50px;
+      color: #e76f51;
+      animation: heartbeat 1.2s infinite ease-in-out;
+    }
+    @keyframes heartbeat {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.25); }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="main-container">
+    <h2 class="title">تفضلي فنجانك جاهز ☕🌸</h2>
+    
+    <div class="cup-wrapper" onclick="openInvitation()">
+      <div class="steam-container">
+        <div class="steam"></div>
+        <div class="steam"></div>
+        <div class="steam"></div>
+      </div>
+      <div class="nescafe-cup">☕</div>
+    </div>
+
+    <button class="action-btn" onclick="openInvitation()">اضغطي هون 🤍</button>
+
+    <div id="invitationCard">
+      <div class="heart-icon">💖</div>
+      <h1 class="invitation-title">🙃تعالي اعملي عصرية معي  </h1>
+      <p class="invitation-desc">
+        يا أطيب خالة بالدنيا كلها.. <br>
+        العصرية ما بتحلى ولا بتكمل إلا بوجودك، وبضحكتك اللي بتنوّر القلب! <br><br>
+        . <br>
+        الله يديم عليكي الصحة والراحة والابتسامة الحلوة دايماً يا رب 💕
+      </p>
+      <div style="font-size: 30px;">🌸🥰✨</div>
+    </div>
+  </div>
+
+  <audio id="cozyMusic" loop>
+    <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-4.mp3" type="audio/mp3">
+  </audio>
+
+  <script>
+    function openInvitation() {
+      const music = document.getElementById('cozyMusic');
+      try {
+        music.play();
+      } catch(e) {
+        console.log("تم حجب التشغيل التلقائي حتى التفاعل");
+      }
+      document.getElementById('invitationCard').style.display = 'flex';
+    }
+  </script>
+</body>
+</html>
